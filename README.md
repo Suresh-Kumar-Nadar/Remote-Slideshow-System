@@ -1,3 +1,4 @@
+
 # Automated Remote Image Slideshow System
 
 A Python application that automatically fetches images from a remote server, organizes them locally, and displays them in a fullscreen slideshow. This system is great for digital signage, event displays, or automated advertising screens that need to update content regularly.
